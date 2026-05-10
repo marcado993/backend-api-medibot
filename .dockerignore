@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# Tests
+tests/
+pytest.ini
+
+# Data (seedeamos en startup)
+data/*.json
+
+# Local DB
+*.db
+*.sqlite
+*.sqlite3
+
+# Scripts local
+scripts/
+requests.http
+
+# Docker
+docker-compose.yml
+
+# Misc
+.DS_Store
